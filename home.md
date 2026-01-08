@@ -12,7 +12,7 @@ https://docs.google.com/document/d/1kN6m5by4XxwC3jd2tZ-Y8-ZnGh-WqPBG_nYzMdnACjQ/
 
 ---
 
-### Project Charts
+### Project Sprint Charts and Metrics
 
 (Please click the below link access in case the PDF doesn't download)
 
